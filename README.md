@@ -5,8 +5,6 @@ It focuses on the **core game mechanics** and is meant as a learning project, no
 
 > ⚠️ Disclaimer: this is just the **basic functionality** – no fancy GUI, no full ruleset, and some UNO rules are simplified.
 
----
-
 ## 🎮 What this project does
 
 * Simulates a **UNO-like card game** in the console.
@@ -21,8 +19,6 @@ It focuses on the **core game mechanics** and is meant as a learning project, no
   * Turn order and passing turns
   * Basic card matching (by **color**, **number/symbol**, or **wild** cards)
   * Win detection (when a player runs out of cards)
-
----
 
 ## 🧩 Card representation
 
@@ -50,8 +46,6 @@ Where:
   * `CC` → Wild / Color Change
 
 The deck is defined in the `deck[]` array and then loaded into a dynamic `Vector<String>`.
-
----
 
 ## 🧠 Game flow (high level)
 
@@ -87,8 +81,6 @@ The deck is defined in the `deck[]` array and then loaded into a dynamic `Vector
 
    * If any player has **0 cards**, they are declared the **winner** and the game ends.
 
----
-
 ## 📂 Structure (main methods)
 
 All the logic lives in `Main.java`:
@@ -120,8 +112,6 @@ All the logic lives in `Main.java`:
 * `print(...)`
   Prints your hand, the number of cards each CPU player has, and the last card played.
 
----
-
 ## ▶️ How to run
 
 1. Make sure you have **Java** installed (JDK 8+ is fine).
@@ -145,7 +135,6 @@ All the logic lives in `Main.java`:
    * Type `play 0` → play the card at index `0` in your hand.
    * Type `pass` → draw a card and pass your turn.
 
----
 
 ## 🚧 Limitations & Notes
 
@@ -163,7 +152,6 @@ The goal of this project is primarily to:
 
 > 🎯 Practice Java basics, arrays/vectors, control flow, and simple game logic.
 
----
 
 ## 💡 Possible improvements
 
@@ -178,6 +166,5 @@ If you want to extend the project, some ideas:
 * Add a scoring system for multiple rounds.
 * Build a small GUI with JavaFX or Swing.
 
----
 
-Enjoy this little **UNO console clone** – it’s meant as a learning stepping stone, not a perfect game.
+Enjoy this little **UNO console clone**; it’s meant as a learning stepping stone, not a perfect game.

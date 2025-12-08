@@ -3,9 +3,9 @@
 This is a **simple console implementation of UNO in Java**.
 It focuses on the **core game mechanics** and is meant as a learning project, not a full, polished clone of the real game.
 
-> ⚠️ Disclaimer: this is just the **basic functionality** – no fancy GUI, no full ruleset, and some UNO rules are simplified.
+> Disclaimer: this is just the **basic functionality** – no fancy GUI, no full ruleset, and some UNO rules are simplified.
 
-## 🎮 What this project does
+## What this project does
 
 * Simulates a **UNO-like card game** in the console.
 * Supports **4 players**:
@@ -20,7 +20,7 @@ It focuses on the **core game mechanics** and is meant as a learning project, no
   * Basic card matching (by **color**, **number/symbol**, or **wild** cards)
   * Win detection (when a player runs out of cards)
 
-## 🧩 Card representation
+## Card representation
 
 Cards are stored as strings like:
 
@@ -47,7 +47,7 @@ Where:
 
 The deck is defined in the `deck[]` array and then loaded into a dynamic `Vector<String>`.
 
-## 🧠 Game flow (high level)
+## Game flow (high level)
 
 1. The program:
 
@@ -136,7 +136,7 @@ All the logic lives in `Main.java`:
    * Type `pass` → draw a card and pass your turn.
 
 
-## 🚧 Limitations & Notes
+##  Limitations & Notes
 
 This project is intentionally **simple** and has several limitations:
 
@@ -150,10 +150,10 @@ This project is intentionally **simple** and has several limitations:
 
 The goal of this project is primarily to:
 
-> 🎯 Practice Java basics, arrays/vectors, control flow, and simple game logic.
+>  Practice Java basics, arrays/vectors, control flow, and simple game logic.
 
 
-## 💡 Possible improvements
+##  Possible improvements
 
 If you want to extend the project, some ideas:
 

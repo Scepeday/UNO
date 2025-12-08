@@ -81,7 +81,7 @@ The deck is defined in the `deck[]` array and then loaded into a dynamic `Vector
 
    * If any player has **0 cards**, they are declared the **winner** and the game ends.
 
-## 📂 Structure (main methods)
+## Structure (main methods)
 
 All the logic lives in `Main.java`:
 
@@ -112,7 +112,7 @@ All the logic lives in `Main.java`:
 * `print(...)`
   Prints your hand, the number of cards each CPU player has, and the last card played.
 
-## ▶️ How to run
+## How to run
 
 1. Make sure you have **Java** installed (JDK 8+ is fine).
 
